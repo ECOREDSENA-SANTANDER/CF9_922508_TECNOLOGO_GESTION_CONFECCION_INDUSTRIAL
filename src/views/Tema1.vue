@@ -8,7 +8,7 @@
         h1 Recursos técnicos de confección
 
       .row.justify-content-center.mb-3(data-aos="zoom-in-left")
-        .col-lg-5.mb-3.col-md-9.p-0
+        .col-lg-5.mb-3.col-md-8.p-0.col-10
           img(src='@/assets/curso/temas/t1/img01.png', alt='')
         .col-lg-7
           .row.justify-content-center
@@ -34,13 +34,13 @@
             .col-lg-12
               p El mecanismo de formación de puntada está determinado por la arquitectura de cada máquina. En una máquina de puntada recta de doble pespunte, la aguja y el garfio enlazan el hilo superior con el hilo de la bobina. En las máquinas de cadeneta, sobrehilado o recubrimiento intervienen uno o varios enlazadores, cuya trayectoria debe coincidir con la posición de la aguja y con la entrega de hilo. Por esta razón, dos equipos que realizan operaciones visualmente semejantes pueden requerir configuraciones, agujas, enhebrados y relaciones de sincronización diferentes.
 
-      p Los gráficos de costura permiten reconocer esta arquitectura sin depender exclusivamente de la apariencia externa del equipo. En ellos se representan el recorrido de los hilos, la penetración de las agujas, el entrelazamiento producido y la posición relativa de las puntadas respecto del borde o de la unión. Su lectura facilita la comprobación de que la máquina instalada corresponde a la especificación técnica de la operación, especialmente cuando intervienen puntadas combinadas o configuraciones de varias agujas.
+      p(data-aos="zoom-in-left") Los gráficos de costura permiten reconocer esta arquitectura sin depender exclusivamente de la apariencia externa del equipo. En ellos se representan el recorrido de los hilos, la penetración de las agujas, el entrelazamiento producido y la posición relativa de las puntadas respecto del borde o de la unión. Su lectura facilita la comprobación de que la máquina instalada corresponde a la especificación técnica de la operación, especialmente cuando intervienen puntadas combinadas o configuraciones de varias agujas.
 
       .subt.mb-4(data-aos='fade-right')
         img(src='@/assets/curso/temas/t1/ico.svg', alt='')
         h3.mb-0.mx-3 Relación funcional de los principales mecanismos de una máquina de confección
 
-      AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
+      AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="zoom-in-left")
         .row.justify-content-center(titulo="Accionamiento y transmisión")
           .col-lg-6.mb-2.mb-md-0
             ul.lista-ul--color
@@ -217,36 +217,36 @@
             figure
               img(src='@/assets/curso/temas/t1/011.png', alt='')
 
-      .cajon.color-acento-contenido.p-4.mb-4
+      .cajon.color-acento-contenido.p-4.mb-4(data-aos="zoom-in-left")
         h4 Criterio técnico de caracterización
         p.mb-0 La función de una máquina no debe deducirse únicamente de su nombre genérico. Es necesario comprobar la clase de puntada, el tipo de alimentación, la configuración de agujas e hilos y los dispositivos instalados. Una máquina de sobrehilado de tres hilos, por ejemplo, no ofrece la misma estructura de costura ni responde a los mismos requerimientos que una configuración de seguridad formada por puntadas combinadas. 
 
-      .row.justify-content-center.mb-5
+      .row.justify-content-center.mb-5(data-aos="zoom-in-left")
         .col-lg-8.mb-3 
           p.bg3.p-4 El sistema de alimentación merece una revisión particular porque determina la manera en que las capas avanzan bajo el prensatelas. El transporte inferior, ejecutado por los dientes de arrastre, resulta habitual en operaciones generales; sin embargo, puede ser insuficiente cuando existen materiales deslizantes, espesores variables o un número elevado de capas. Los sistemas de aguja transportadora, doble transporte, triple transporte o alimentación diferencial incorporan movimientos adicionales para reducir desplazamientos o controlar el estiramiento.
           p En tejido de punto, el transporte diferencial permite modificar la relación de avance entre los dientes anteriores y posteriores. Su regulación puede compensar la tendencia del material a ondularse, estirarse o fruncirse durante el sobrehilado. No obstante, el resultado también depende de la presión del prensatelas, la longitud de puntada, la tensión de los hilos y las propiedades elásticas del tejido. El manual de la serie MO-6800S, por ejemplo, relaciona expresamente la longitud de puntada con el material y el transporte diferencial, lo que evidencia que estos parámetros no deben ajustarse como variables independientes (JUKI Corporation, 2016). 
-        .col-lg-4
+        .col-lg-4.col-9.col-md-8
           img(src='@/assets/curso/temas/t1/img05.png', alt='')
 
       separador
       #t_1_2.titulo-segundo.mb-4(data-aos="zoom-in-left")
         h2 1.2 Parámetros de operación
 
-      .row.justify-content-center.align-items-center.mb-4
-        .col-lg-5.mb-3 
+      .row.justify-content-center.align-items-center.mb-4(data-aos="zoom-in-left")
+        .col-lg-5.mb-3.col-10
           img(src='@/assets/curso/temas/t1/img06.png', alt='')
         .col-lg-7 
           p Los parámetros de operación establecen las condiciones bajo las cuales la máquina ejecuta una costura. Su determinación parte de la especificación del producto, pero debe validarse mediante una muestra elaborada con el material, el hilo, la aguja, el número de capas y el aditamento previstos. Una configuración aceptable en una referencia puede producir resultados diferentes cuando cambia el gramaje, la composición, el acabado superficial o la elasticidad del material.
           p No existe un valor universal de velocidad, presión, tensión o calibre de aguja aplicable a todas las operaciones. Cada ajuste debe mantenerse dentro del intervalo permitido por el fabricante y, simultáneamente, responder a los requisitos del producto. La velocidad nominal del equipo representa un límite técnico; no equivale necesariamente a la velocidad conveniente para una operación específica. Curvas cerradas, costuras de precisión, materiales sensibles al calor o ensambles con cambios bruscos de espesor pueden exigir una velocidad inferior.
 
-      .subt.mb-4(data-aos='fade-right')
+      .subt.mb-5(data-aos='fade-right')
         img(src='@/assets/curso/temas/t1/ico.svg', alt='')
         h3.mb-0.mx-3 Parámetros técnicos que intervienen en la operación de costura
 
-      TabsC.color-primario
+      TabsC.color-primario(data-aos="zoom-in-left")
         .py-3.py-md-4(titulo="Velocidad y puntada")
           .row.justify-content-center
-            .col-md-4
+            .col-md-4.mb-3.col-8
               figure
                 img(src='@/assets/curso/temas/t1/1.png', alt='')
             .col-md-7.mb-4.mb-md-0 
@@ -269,7 +269,7 @@
 
         .py-3.py-md-4(titulo="Hilos y agujas")
           .row.justify-content-center
-            .col-md-4
+            .col-md-4.mb-3.col-8
               figure
                 img(src='@/assets/curso/temas/t1/2.png', alt='')
             .col-md-7.mb-4.mb-md-0
@@ -300,7 +300,7 @@
      
         .py-3.py-md-4(titulo="Alimentación y transporte")
           .row.justify-content-center
-            .col-md-4
+            .col-md-4.mb-3.col-8
               figure
                 img(src='@/assets/curso/temas/t1/3.png', alt='')
             .col-md-7.mb-4.mb-md-0
@@ -331,7 +331,7 @@
   
         .py-3.py-md-4(titulo="Costura y lubricación")
           .row.justify-content-center
-            .col-md-4
+            .col-md-4.mb-3.col-8
               figure
                 img(src='@/assets/curso/temas/t1/4.png', alt='')
             .col-md-7.mb-4.mb-md-0
@@ -353,6 +353,374 @@
                     p.mb-0 #[b Riesgo de una configuración inadecuada:] contaminación, calentamiento, desgaste, ruido o bloqueo del mecanismo.
 
       p La densidad de puntada puede expresarse como puntadas por centímetro o puntadas por pulgada. Cuando se conoce el número de puntadas contenidas en una longitud medida, se aplica la siguiente relación:
+
+      .row.justify-content-center.align-items-center.mb-3(data-aos="zoom-in-left")
+        .col-lg-3.mb-3.col-8.col-md-6
+          img(src='@/assets/curso/temas/t1/img07.png', alt='')
+        .col-lg-9
+          .row.justify-content-center.align-items-center.mb-3.bg4.g-0
+            .col-lg-5.p-0
+              img.w-100.h-100.d-block.object-fit-cover(src='@/assets/curso/temas/t1/img08.svg', alt='')
+            .col-lg-7
+              .row.mb-0.p-4
+                .col-lg-12
+                  h4 Densidad de puntadas (puntadas/cm) = N / L
+                  p Donde:
+                  ul.lista-ul--color
+                  li.d-flex.mb-3
+                    i.fas.fa-angle-right3
+                    div
+                      p.mb-0 #[b N] corresponde al número de puntadas contadas.
+                  li.d-flex.mb-3
+                    i.fas.fa-angle-right3
+                    div
+                      p.mb-3 #[b L] representa la longitud inspeccionada, expresada en centímetros.
+                      h5 Longitud de puntada (mm) = 10 / Densidad de puntadas (puntadas/cm)
+
+          p El resultado debe confirmarse sobre la costura real. La compresión del material, el deslizamiento entre capas, el transporte diferencial y la respuesta mecánica del equipo pueden producir diferencias entre el valor configurado y el valor medido.
+
+      .cajon.color-acento-contenido.p-4.mb-4(data-aos="zoom-in-left")
+        h5 Control de variables
+        p Ante una desviación de calidad, conviene modificar un parámetro por vez y registrar el resultado. Alterar simultáneamente tensión, presión, longitud y transporte impide identificar la causa del cambio y dificulta recuperar la configuración anterior.
+
+      .row.justify-content-center.mb-5
+        .col-lg-8.mb-3 
+          p.bg3.p-4 La tensión del hilo debe evaluarse a partir de la estructura de la puntada, no de la posición física de una perilla. En máquinas de doble pespunte se busca que el entrelazamiento permanezca dentro del espesor de la unión. En máquinas de sobrehilado o recubrimiento, cada hilo cumple una función distinta; por ello, las tensiones se regulan individualmente hasta obtener cobertura, elasticidad y estabilidad sin comprimir el borde. La documentación oficial de la serie MO-6800S señala que el ajuste depende, entre otros factores, del tipo y espesor del material, la longitud de puntada y el ancho de costura (JUKI Corporation, 2016). 
+          p La relación entre aguja e hilo también incide en la estabilidad del proceso. Un calibre excesivo aumenta el tamaño de la perforación y puede deteriorar materiales finos; uno insuficiente restringe el paso del hilo, incrementa la fricción y favorece las roturas. La punta debe responder a la estructura textil: no se selecciona únicamente por el espesor, sino por la forma en que debe penetrar, separar o cortar las fibras. Además, la aguja tiene que corresponder al sistema indicado para el modelo, pues la longitud del talón, la orientación y la geometría de formación del bucle condicionan su relación con el garfio o el enlazador.
+        .col-lg-4.col-10.col-md-8
+          img(src='@/assets/curso/temas/t1/img08.png', alt='')
+
+      .bloque-texto-g.bg6.p-3.p-sm-4.p-md-5.mb-4(data-aos="zoom-in-left")
+        .bloque-texto-g__img(
+          :style="{'background-image': `url(${require_src('@/assets/curso/temas/t1/img09.png')})`}"
+        )
+        .bloque-texto-g__texto.p-4
+          p.mb-0 El análisis del trabajo examina cómo se relacionan las operaciones, las tareas, los movimientos, los recursos y las condiciones técnicas que intervienen en la obtención de un resultado productivo. Su propósito no consiste únicamente en describir lo que ocurre, sino en reconocer la función de cada actividad, su ubicación dentro de la secuencia y su contribución a la transformación del producto.
+
+            br
+            br
+            | En confección industrial, una operación aparentemente sencilla puede integrar preparación de piezas, orientación, posicionamiento, accionamiento de la máquina, control visual, retiro y transferencia. Si estas acciones se observan como un único bloque, resulta difícil identificar dónde se presentan manipulaci
+
+      separador
+      #t_1_3.titulo-segundo.mb-4(data-aos="zoom-in-left")
+        h2 1.3 Sincronización y calibración
+
+      .row.justify-content-center.mb-3(data-aos="zoom-in-left")
+        .col-lg-5.mb-3.col-md-9.p-0.col-10
+          img(src='@/assets/curso/temas/t1/img10.png', alt='')
+        .col-lg-7
+          .row.justify-content-center
+            .col-lg-2.mb-3.col-4.col-md-2
+              img(src='@/assets/curso/temas/t1/img11.svg', alt='')
+            .col-lg-10
+              p La sincronización corresponde a la relación temporal y espacial entre los mecanismos que participan en el ciclo de costura. No se limita a alinear piezas: determina el instante en que la aguja forma el bucle, el garfio o el enlazador lo captura, el tirahílos recupera el hilo y el transporte desplaza el material. Una variación mínima en altura, separación o momento de actuación puede impedir la formación regular de la puntada aun cuando cada elemento funcione de manera independiente.
+          p Conviene distinguir la sincronización, el ajuste y la calibración. El ajuste modifica una condición mecánica o electrónica hasta alcanzar el valor prescrito; la sincronización coordina la posición y el movimiento de varios mecanismos. En sentido metrológico, la calibración establece la relación entre las indicaciones de un instrumento y valores de referencia asociados con sus incertidumbres. Por consiguiente, la regulación del garfio respecto de la aguja constituye principalmente una sincronización o un ajuste, mientras que la comprobación de un tacómetro, tensiómetro o instrumento de medición sí puede requerir calibración metrológica (Joint Committee for Guides in Metrology [JCGM], 2012). 
+
+      .subt.mb-5(data-aos='fade-right')
+        img(src='@/assets/curso/temas/t1/ico.svg', alt='')
+        h3.mb-0.mx-3 Relaciones de sincronización y criterios de comprobación
+
+      .fondo01.mb-4.p-4(data-aos="zoom-in-left")
+        .row.justify-content-center.align-items-center
+          .col-lg-11
+            SlyderF(columnas="col-lg-6 col-xl-4")
+              .tarjeta.bg5.p-4
+                .row.justify-content-center.mb-3
+                  .col-8.col-md-5.col-lg-7
+                    img(src='@/assets/curso/temas/t1/1.svg' alt='')
+                h4.text-center Aguja y garfio
+                p #[b Comprobación requerida:] verificar altura de la barra, instante de captura del bucle, distancia entre la punta del garfio y la aguja, orientación y sistema de aguja.
+                p #[b Consecuencia posible de la desviación:] puntadas saltadas, contacto mecánico, daño de la aguja o rotura del hilo.
+
+              .tarjeta.bg5.p-4
+                .row.justify-content-center.mb-3
+                  .col-8.col-md-5.col-lg-7
+                    img(src='@/assets/curso/temas/t1/2.svg' alt='')
+                h4.text-center Aguja y enlazador
+                p #[b Comprobación requerida:] comprobar trayectoria, separación lateral, cruce, altura y coincidencia con el bucle formado.
+                p #[b Consecuencia posible de la desviación:] cadeneta incompleta, bucles irregulares, saltos o colisión entre elementos.
+
+              .tarjeta.bg5.p-4
+                .row.justify-content-center.mb-3
+                  .col-8.col-md-5.col-lg-7
+                    img(src='@/assets/curso/temas/t1/3.svg' alt='')
+                h4.text-center Aguja y guardaagujas
+                p #[b Comprobación requerida:] confirmar que el protector limite la desviación sin ejercer una presión que altere la trayectoria normal.
+                p #[b Consecuencia posible de la desviación:] contacto con el garfio o enlazador, desgaste, falla de formación o rotura de aguja.
+
+              .tarjeta.bg5.p-4
+                .row.justify-content-center.mb-3
+                  .col-8.col-md-5.col-lg-7
+                    img(src='@/assets/curso/temas/t1/4.svg' alt='')
+                h4.text-center Aguja y transporte
+                p #[b Comprobación requerida:] revisar que los dientes se encuentren en la posición correspondiente durante la penetración y el desplazamiento.
+                p #[b Consecuencia posible de la desviación:] desviación de la aguja, avance irregular, daño del material o rotura.
+
+              .tarjeta.bg5.p-4
+                .row.justify-content-center.mb-3
+                  .col-8.col-md-5.col-lg-7
+                    img(src='@/assets/curso/temas/t1/5.svg' alt='')
+                h4.text-center Transporte y prensatelas
+                p #[b Comprobación requerida:] verificar altura, presión, contacto, paralelismo y libertad de movimiento.
+                p #[b Consecuencia posible de la desviación:] deslizamiento entre capas, marcas, longitud irregular o dificultad de avance.
+
+              .tarjeta.bg5.p-4
+                .row.justify-content-center.mb-3
+                  .col-8.col-md-5.col-lg-7
+                    img(src='@/assets/curso/temas/t1/6.svg' alt='')
+                h4.text-center Cuchilla superior e inferior
+                p #[b Comprobación requerida:] comprobar alineación, filo, solapamiento, altura y capacidad de corte mediante prueba controlada.
+                p #[b Consecuencia posible de la desviación:] borde irregular, corte incompleto, exceso de recorte o daño del tejido.
+
+              .tarjeta.bg5.p-4
+                .row.justify-content-center.mb-3
+                  .col-8.col-md-5.col-lg-7
+                    img(src='@/assets/curso/temas/t1/7.svg' alt='')
+                h4.text-center Tirahilos y formación de puntada
+                p #[b Comprobación requerida:] revisar el momento y la cantidad de entrega y recuperación del hilo durante el ciclo.
+                p #[b Consecuencia posible de la desviación:] tensión variable, bucles flojos, rotura del hilo o cierre irregular.
+
+              .tarjeta.bg5.p-4
+                .row.justify-content-center.mb-3
+                  .col-8.col-md-5.col-lg-7
+                    img(src='@/assets/curso/temas/t1/8.svg' alt='')
+                h4.text-center Mecanismo de alimentación diferencial
+                p #[b Comprobación requerida:] comprobar relación de avance, recorrido, ajuste fino y respuesta sobre una muestra representativa.
+                p #[b Consecuencia posible de la desviación:] ondulación, fruncimiento no previsto, estiramiento o variación dimensional.
+
+              .tarjeta.bg5.p-4
+                .row.justify-content-center.mb-3
+                  .col-8.col-md-5.col-lg-7
+                    img(src='@/assets/curso/temas/t1/9.svg' alt='')
+                h4.text-center Posicionador de aguja y cortahilos
+                p #[b Comprobación requerida:] verificar la posición de parada, la señal de los sensores y la secuencia de actuación.
+                p #[b Consecuencia posible de la desviación:] corte incompleto, hilo demasiado corto, interferencia mecánica o parada incorrecta.
+
+      .subt.mb-5(data-aos='fade-right')
+        img(src='@/assets/curso/temas/t1/ico.svg', alt='')
+        h3.mb-0.mx-3 Secuencia técnica para la puesta a punto
+
+      .row.justify-content-center.align-items-center.mb-4(data-aos="zoom-in-left")
+        .col-lg-10
+          PasosA.color-primario.mb-5(tipo="n")
+            .row.justify-content-center.align-items-center
+              .col-md-8.mb-4.mb-md-0
+                h4 Identificar el equipo
+                p Registrar marca, modelo, subclase, número de serie, tipo de motor y dispositivos instalados.
+              .col-md-2.col-8
+                figure
+                  img(src='@/assets/curso/temas/t1/01.svg', alt='')
+
+
+            .row.justify-content-center.align-items-center
+              .col-md-2.mb-4.mb-md-0.col-8
+                figure
+                  img(src='@/assets/curso/temas/t1/02.svg', alt='')
+              .col-md-8
+                h4.text-izq Consultar la documentación correspondiente
+                p.text-izq Localizar el manual de operación, el manual de servicio y las cotas aplicables a la configuración exacta.
+
+            .row.justify-content-center.align-items-center
+              .col-md-8.mb-4.mb-md-0
+                h4 Asegurar la condición de intervención
+                p Desconectar las fuentes de energía, comprobar la detención total y aplicar el procedimiento de seguridad definido para evitar una puesta en marcha inesperada.
+              .col-md-2.col-8
+                figure
+                  img(src='@/assets/curso/temas/t1/03.svg', alt='')
+
+            .row.justify-content-center.align-items-center
+              .col-md-2.mb-4.mb-md-0.col-8
+                figure
+                  img(src='@/assets/curso/temas/t1/04.svg', alt='')
+              .col-md-8
+                h4.text-izq Inspeccionar los elementos básicos
+                p.text-izq Revisar limpieza, lubricación, montaje de aguja, enhebrado, desgaste, fijaciones, holguras y daños superficiales.
+
+            .row.justify-content-center.align-items-center
+              .col-md-8.mb-4.mb-md-0
+                h4 Establecer la referencia mecánica
+                p Ubicar el volante, la barra de aguja o el mecanismo correspondiente en la posición indicada por el fabricante.
+              .col-md-2.col-8
+                figure
+                  img(src='@/assets/curso/temas/t1/05.svg', alt='')
+
+
+            .row.justify-content-center.align-items-center
+              .col-md-2.mb-4.mb-md-0.col-8
+                figure
+                  img(src='@/assets/curso/temas/t1/06.svg', alt='')
+              .col-md-8
+                h4.text-izq Verificar las relaciones críticas
+                p.text-izq Medir alturas, separaciones, cruces y momentos de actuación con instrumentos adecuados, sin transferir valores tomados de otro modelo.
+
+            .row.justify-content-center.align-items-center
+              .col-md-8.mb-4.mb-md-0
+                h4 Realizar el ajuste autorizado
+                p Modificar una relación por vez, conservar el orden técnico y aplicar el torque o método de fijación especificado.
+              .col-md-2.col-8
+                figure
+                  img(src='@/assets/curso/temas/t1/07.svg', alt='')
+
+
+            .row.justify-content-center.align-items-center
+              .col-md-2.mb-4.mb-md-0.col-8
+                figure
+                  img(src='@/assets/curso/temas/t1/08.svg', alt='')
+              .col-md-8
+                h4.text-izq Comprobar manualmente el ciclo
+                p.text-izq Girar el volante en el sentido normal de operación para descartar colisiones antes de energizar el equipo.
+
+            .row.justify-content-center.align-items-center
+              .col-md-8.mb-4.mb-md-0
+                h4 Ejecutar una prueba controlada
+                p Iniciar a baja velocidad y utilizar una muestra con los materiales, hilos, capas y aditamentos previstos.
+              .col-md-2.col-8
+                figure
+                  img(src='@/assets/curso/temas/t1/09.svg', alt='')
+
+
+            .row.justify-content-center.align-items-center
+              .col-md-2.mb-4.mb-md-0.col-8
+                figure
+                  img(src='@/assets/curso/temas/t1/010.svg', alt='')
+              .col-md-8
+                h4.text-izq Validar y registrar
+                p.text-izq Examinar la puntada, la alimentación, el corte, el ruido, la temperatura y la estabilidad; posteriormente, documentar valores iniciales, ajustes efectuados y resultado obtenido.
+
+        p Las cotas de sincronización son específicas para cada familia, subclase y configuración. El manual de la serie MO-6800S, por ejemplo, establece determinadas separaciones para los guardaagujas y un intervalo de solapamiento de las cuchillas. Tales valores sirven como referencias exclusivas de los modelos descritos; no deben trasladarse a otra máquina sin comprobar su documentación técnica (JUKI Corporation, 2016). 
+
+      .cajon.color-acento-contenido.p-4.mb-4(data-aos="zoom-in-left")
+        h4 Advertencia técnica
+        p.mb-0 Eliminar una puntada saltada acercando indiscriminadamente el garfio o el enlazador a la aguja puede generar contacto mecánico, desgaste y rotura. Antes de alterar la sincronización deben descartarse montaje incorrecto, aguja deformada, sistema incompatible, enhebrado defectuoso, tensión excesiva y daño superficial. 
+
+      .subt.mb-5(data-aos='fade-right')
+        img(src='@/assets/curso/temas/t1/ico.svg', alt='')
+        h3.mb-0.mx-3 Matriz básica para orientar la verificación de desviaciones
+
+      .row.justify-content-center.align-items-center.mb-5(data-aos="zoom-in-left")
+        .col-lg-8.mb-4 
+          AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
+            .row.justify-content-center(titulo="Puntadas saltadas")
+              .col-lg-12
+                ul.lista-ul--color
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p.mb-0 #[b Verificaciones iniciales:] revisar sistema, calibre, estado, orientación y penetración de la aguja; comprobar el enhebrado.
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p #[b Relaciones técnicas posteriores:] verificar altura de barra, formación del bucle, temporización y separación del garfio o enlazador.
+
+            .row.justify-content-center(titulo="Rotura del hilo")
+              .col-lg-12
+                ul.lista-ul--color
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p.mb-0 #[b Verificaciones iniciales:] examinar tensión, trayectoria, calidad del hilo, aguja, guías y superficies con rebabas.
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p #[b Relaciones técnicas posteriores:] comprobar generación de calor, entrega de hilo y sincronización del elemento formador de puntada.
+
+            .row.justify-content-center(titulo="Longitud irregular")
+              .col-lg-12
+                ul.lista-ul--color
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p.mb-0 #[b Verificaciones iniciales:] revisar presión del prensatelas, limpieza de los dientes, número de capas y estabilidad del material.
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p #[b Relaciones técnicas posteriores:] verificar altura, inclinación y temporización del transporte, así como desgaste o juego mecánico.
+
+            .row.justify-content-center(titulo="Ondulación o fruncimiento")
+              .col-lg-12
+                ul.lista-ul--color
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p.mb-0 #[b Verificaciones iniciales:] evaluar tensión, presión, densidad de puntada, diferencial y manipulación del material.
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p #[b Relaciones técnicas posteriores:] comprobar sincronización de alimentación y correspondencia entre aditamento, prensatelas y material.
+
+            .row.justify-content-center(titulo="Ruido o golpe mecánico")
+              .col-lg-12
+                ul.lista-ul--color
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p.mb-0 #[b Verificaciones iniciales:] detener el equipo y revisar aguja, fijaciones, lubricación, piezas flojas y posibles contactos.
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p #[b Relaciones técnicas posteriores:] examinar holguras, alineación, sincronización y desgaste de los mecanismos involucrados.
+
+            .row.justify-content-center(titulo="Corte irregular del borde")
+              .col-lg-12
+                ul.lista-ul--color
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p.mb-0 #[b Verificaciones iniciales:] inspeccionar filo, limpieza, material adherido y montaje de las cuchillas.
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p #[b Relaciones técnicas posteriores:] comprobar altura, alineación, solapamiento y recorrido del mecanismo de corte.
+
+            .row.justify-content-center(titulo="Mancha de aceite")
+              .col-lg-12
+                ul.lista-ul--color
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p.mb-0 #[b Verificaciones iniciales:] revisar nivel, tipo de lubricante, limpieza externa y acumulaciones en guías o cubiertas.
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p #[b Relaciones técnicas posteriores:] verificar dosificación, retorno, sellos, mechas y funcionamiento del sistema de lubricación.
+
+            .row.justify-content-center(titulo="Rotura de aguja")
+              .col-lg-12
+                ul.lista-ul--color
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p.mb-0 #[b Verificaciones iniciales:] examinar calibre, desviación, espesor de la unión, montaje y manipulación del material.
+                  li.d-flex.mb-0
+                    i.fas.fa-angle-right3
+                    p #[b Relaciones técnicas posteriores:] comprobar alineación con placa y prensatelas, guardaagujas, transporte y sincronización.
+        .col-lg-4.d-none.d-lg-block
+          img(src='@/assets/curso/temas/t1/img12.png', alt='')
+
+
+      .row.justify-content-center.mb-3.bg2.g-0(data-aos="zoom-in-left")
+        .col-lg-5.p-0
+          img.w-100.h-100.d-block.object-fit-cover(src='@/assets/curso/temas/t1/img13.png', alt='')
+        .col-lg-7
+          .row.justify-content-center.align-items-center
+            .col-lg-12.mb-0.p-5
+              p Toda intervención que exija retirar guardas, acceder a mecanismos internos o modificar relaciones críticas debe ser ejecutada por personal autorizado y con el equipo aislado de sus fuentes de energía. La documentación técnica del fabricante insiste en la desconexión eléctrica antes de cambiar agujas, ajustar mecanismos, limpiar o efectuar reparaciones; de manera complementaria, la norma ISO 10821 establece requisitos de seguridad aplicables a máquinas, unidades y sistemas industriales de costura (ISO, 2005; JUKI Corporation, 2016). 
+              p La aceptación final no se obtiene únicamente porque la máquina opere sin ruido o complete la puntada. Debe comprobarse que la muestra conserve las dimensiones previstas, que el material no presente deterioro, que la estructura de costura sea estable y que los parámetros puedan repetirse. El registro de la configuración aprobada constituye la referencia para posteriores verificaciones y permite diferenciar una variación propia del material de una desviación técnica del equipo.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
