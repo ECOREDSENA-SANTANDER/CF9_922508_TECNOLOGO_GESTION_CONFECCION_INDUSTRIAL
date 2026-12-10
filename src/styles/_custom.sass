@@ -97,6 +97,78 @@ figcaption
 
 .bg1
   background-color: #FBE8D7
+.bg2
+  background-color: #BBDFEE
+  border-top-right-radius: 80px
+.bg3
+  background-color: #D0D7DC
+.fa-angle-right2
+  content: url('../assets/curso/temas/t1/ico2.svg')
+  align-self: flex-start !important
+.lista-ul--color li 
+  display: flex
+  align-items: flex-start !important
+.fa-angle-right3
+  content: url('../assets/curso/temas/t1/ico3.svg')
+  align-self: flex-start !important
+.lista-ul--color li 
+  display: flex
+  align-items: flex-start !important
+.acordion__accion__btn--a 
+  background-color: #FFD548 !important
+.acordion .tarjeta--azul
+  background-color: #513013 !important
+  .acordion__titulo h3
+    color: #fff !important
+  &.acordion__activo
+    .acordion__titulo h3
+      color: #000 !important
+.acordion .tarjeta.tarjeta--azul.acordion__activo
+  background-color: #55AFD4 !important
+
+.subt
+  display: flex
+  align-items: center
+  position: relative  
+  width: fit-content  
+  img
+    width: 40px
+    z-index: 1
+  h3 
+    z-index: 1
+  &::before
+    content: ''
+    position: absolute
+    background-color: #55AFD4  
+    border-radius: 100px
+    width: 100%
+    height: 4px
+    z-index: 0
+    bottom: -7px
+  &::after
+    content: ''
+    position: absolute
+    border-bottom: 1px dashed #A1B0B9
+    width: 100%
+    height: 4px
+    z-index: 0
+    bottom: 0px
+
+.tabs-c
+  border-bottom: 0px
+  &__header
+    margin-bottom: 0px
+  &__tab--active
+    font-weight: bold
+.tabs-c.color-primario .tabs-c__tab--active 
+  border-bottom-color: #FFD548 !important
+  background-color: #FFF2C7
+.tabs-c.color-primario .tabs-c__tab--active:before 
+  border-top-color: #FFD548
+.tabs-c__tab 
+  border-bottom: 4px solid #163B50
+  background-color: #D0D7DC
+
 /**************************************************************/
 /*Media Queries*/  
 /**************************************************************/
