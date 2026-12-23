@@ -361,9 +361,10 @@
           .row.justify-content-center.align-items-center.mb-3.bg4.g-0
             .col-lg-5.p-0
               img.w-100.h-100.d-block.object-fit-cover(src='@/assets/curso/temas/t1/img08.svg', alt='')
-            .col-lg-7
-              .row.mb-0.p-4
+            .col-lg-7.p-2
+              .row.mb-0
                 .col-lg-12
+                  br
                   h4 Densidad de puntadas (puntadas/cm) = N / L
                   p Donde:
                   ul.lista-ul--color
