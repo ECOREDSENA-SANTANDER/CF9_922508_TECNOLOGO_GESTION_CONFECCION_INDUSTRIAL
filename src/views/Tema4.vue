@@ -95,10 +95,55 @@
     .subt.mb-4(data-aos='fade-right')
         img(src='@/assets/curso/temas/t1/ico.svg', alt='')
         h3.mb-0.mx-3 Condiciones del inventario
-
     .row.justify-content-center.align-items-center.mb-3
       .col-lg-12
-        img(src='@/assets/curso/temas/t4/interactiva.svg', alt='')
+        ImagenInfografica.color-acento-botones
+          template(v-slot:imagen)
+            figure
+              img(src='@/assets/curso/temas/t4/interactiva.svg', alt='')
+        
+
+          .tarjeta.bg8.p-3(x="30%" y="77%" numero="1")
+            .h5.mb-2 Disponible
+            p.mb-0 Existencia conforme y autorizada para utilización o despacho.
+
+          .tarjeta.bg8.p-3(x="25%" y="54%" numero="2")
+            .h5.mb-2 Reservado
+            p.mb-0 Inventario asignado a una orden, pedido o necesidad específica.
+
+          .tarjeta.bg8.p-3(x="29%" y="30%" numero="3")
+            .h5.mb-2 En inspección
+            p.mb-0 Existencia pendiente de verificación o liberación.
+
+          .tarjeta.bg8.p-3(x="41%" y="8%" numero="4")
+            .h5.mb-2 Retenido
+            p.mb-0 Inventario temporalmente bloqueado mientras se toma una decisión.
+
+          .tarjeta.bg8.p-3(x="68%" y="16%" numero="5")
+            .h5.mb-2 No conforme
+            p.mb-0 Existencia que incumple una especificación identificada.
+
+          .tarjeta.bg8.p-3(x="74%" y="50%" numero="6")
+            .h5.mb-2 En reproceso
+            p.mb-0 Producto asignado a una corrección autorizada.
+
+          .tarjeta.bg8.p-3(x="70%" y="77%" numero="7")
+            .h5.mb-2 En devolución
+            p.mb-0 Existencia separada para retornar al proveedor o recibir nuevamente del cliente.
+
+          .tarjeta.bg8.p-3(x="40%" y="55%" numero="8")
+            .h5.mb-2 Obsoleto
+            p.mb-0 Material o producto que perdió vigencia técnica, comercial o documental.
+
+          .tarjeta.bg8.p-3(x="57%" y="55%" numero="9")
+            .h5.mb-2 Desecho
+            p.mb-0 Existencia cuya recuperación o utilización no ha sido autorizada.
+
+
+         
+
+    
+        
 
     .cajon.color-acento-contenido.p-4.mb-4
       .h5 Criterio de disponibilidad
@@ -421,7 +466,7 @@
     separador
     #t_4_3.titulo-segundo.mb-4(data-aos="zoom-in-left")
       h2 4.3 Kardex, trazabilidad y márgenes de error
-s
+
 
     .bloque-texto-g.bloque-texto-g--inverso.bg7.p-3.p-sm-4.p-md-5.mb-3
       .bloque-texto-g__img(
@@ -435,33 +480,394 @@ s
           p Cada movimiento necesita un documento de origen. Las entradas pueden corresponder a recepciones, devoluciones, reintegros o ajustes autorizados; las salidas pueden originarse en consumos, despachos, devoluciones al proveedor, bajas o traslados. Una transferencia entre ubicaciones no modifica la cantidad total, pero debe registrar simultáneamente el origen y el destino.
 
 
+    .titulo-sexto.color-acento-contenido(data-aos='fade-right')
+      h5 Tabla 4.
+      span Campos mínimos de Kardex de inventario
+
+    .tabla-a.color-primario.mb-4
+      table
+        thead
+          tr
+            th.w-25 Campo
+            th Función
+        tbody
+          tr
+            td Código del artículo
+            td Identifica de manera unívoca la referencia controlada.
+
+          tr
+            td Descripción técnica
+            td Diferencia composición, color, talla, dimensión, versión u otras características.
+
+          tr
+            td Unidad base
+            td Establece la unidad en la cual se conserva el saldo.
+
+          tr
+            td Lote o serie
+            td Mantiene la relación con el origen o agrupación productiva.
+
+          tr
+            td Ubicación
+            td Indica el lugar físico en el que debe encontrarse la existencia.
+
+          tr
+            td Estado
+            td Diferencia inventario disponible, reservado, retenido, no conforme o en reproceso.
+
+          tr
+            td Fecha y hora
+            td Establece la secuencia temporal del movimiento.
+
+          tr
+            td Documento
+            td Relaciona el movimiento con recepción, orden, requisición, transferencia, devolución o ajuste.
+
+          tr
+            td Tipo de movimiento
+            td Identifica si corresponde a entrada, salida, traslado, reserva, liberación o ajuste.
+
+          tr
+            td Cantidad de entrada
+            td Registra el incremento expresado en la unidad base.
+
+          tr
+            td Cantidad de salida
+            td Registra la disminución expresada en la unidad base.
+
+          tr
+            td Saldo
+            td Muestra la existencia resultante después del movimiento.
+
+          tr
+            td Orden o destino
+            td Relaciona la salida con la necesidad productiva o comercial.
+
+          tr
+            td Responsable
+            td Identifica quién registró, entregó, recibió o autorizó el movimiento.
+
+          tr
+            td Observación
+            td Documenta diferencias, conversiones, bloqueos o condiciones particulares.
+
+    
+      figcaption.mb-0 Fuentes: Mercado (2007), Silver et al. (2017) y Wild (2004, 2018).
+
+    .subt.mb-4(data-aos='fade-right')
+        img(src='@/assets/curso/temas/t1/ico.svg', alt='')
+        h3.mb-0.mx-3 Integridad del Kardex
 
 
+    .row.justify-content-center.align-items-center.mb-3(data-aos="zoom-in-left")
+      .col-lg-5.mb-3.mb-lg-0.p-0
+        img.w-100.h-100.d-block.object-fit-cover(src='@/assets/curso/temas/t4/img13.png', alt='')
+      .col-lg-7
+        .row.justify-content-center.align-items-center.bg2.p-4
+          .col-lg-12
+            p El saldo se obtiene mediante la relación:
+            p #[b Sf = Si + E − S]
+            p Donde:
+            ul.lista-ul--color
+              li.d-flex.mb-1
+                i.fas.fa-angle-right3
+                p.mb-0 #[b Sf] corresponde al saldo final.
+              li.d-flex.mb-1
+                i.fas.fa-angle-right3
+                p.mb-0 #[b Si] representa el saldo inicial.
+              li.d-flex.mb-1
+                i.fas.fa-angle-right3
+                p.mb-0 #[b E] corresponde a las entradas del periodo.
+              li.d-flex.mb-1
+                i.fas.fa-angle-right3
+                p.mb-0 #[b S] representa las salidas del periodo.
+
+    p Un saldo negativo indica que se registró una salida superior a la existencia disponible. Esta condición no debe normalizarse mediante un ajuste automático; requiere revisar fechas, unidades, documentos pendientes, duplicación de movimientos y transferencias no recibidas.
+
+    p El registro debe mantener la misma unidad base en todos los movimientos. Si una recepción se consigna en cajas y el consumo en unidades sin aplicar el factor correspondiente, el saldo pierde significado. También debe evitarse registrar como consumo el total entregado al área productiva cuando parte del material retorna como sobrante utilizable.
+
+    .subt.mb-4(data-aos='fade-right')
+        img(src='@/assets/curso/temas/t1/ico.svg', alt='')
+        h3.mb-0.mx-3 Trazabilidad
+
+    p La trazabilidad permite seguir la historia, aplicación, ubicación y transformación de una existencia. En confección debe operar en dos direcciones:
+
+    .row.justify-content-center.align-items-center.mb-3
+      .col-lg-6.mb-3 
+        img(src='@/assets/curso/temas/t4/ico.svg', alt='')
+      .col-lg-6.mb-3
+        img(src='@/assets/curso/temas/t4/ico1.svg', alt='')
+
+    p La norma ISO 22095:2020 proporciona un marco general para diseñar y administrar cadenas de custodia aplicables a materiales y productos. El estándar GS1 de trazabilidad organiza el seguimiento mediante identificaciones, eventos críticos y datos asociados que deben capturarse durante el flujo físico (ISO, 2020; GS1, 2017). 
 
 
+    .subt.mb-4(data-aos='fade-right')
+        img(src='@/assets/curso/temas/t1/ico.svg', alt='')
+        h3.mb-0.mx-3 Eventos e información para la trazabilidad del inventario
+
+   
+    TabsC.color-primario
+      .row.justify-content-center.align-items-center.p-4(titulo="Recepción e inspección")
+        .col-lg-5.mb-3.mb-lg-0
+          img.w-100(src='@/assets/curso/temas/t4/1.png', alt='')
+        .col-lg-7
+          ul.lista-ul--color
+            li.d-flex.mb-3
+              i.fas.fa-angle-right3
+              div
+                p.mb-0 #[b Recepción]
+                p.mb-0 #[b Información que debe conservarse:] proveedor, documento, fecha, código, lote, cantidad, unidad y condición.
+                p.mb-0 #[b Relación esperada:] vincula la existencia recibida con su origen.
+            li.d-flex.mb-3
+              i.fas.fa-angle-right3
+              div
+                p.mb-0 #[b Inspección]
+                p.mb-0 #[b Información que debe conservarse:] resultado, responsable, fecha, cantidad aceptada, retenida o rechazada.
+                p.mb-0 #[b Relación esperada:] determina el estado de disponibilidad.
+
+      .row.justify-content-center.align-items-center.p-4(titulo="Almacenamiento y reserva")
+        .col-lg-5.mb-3.mb-lg-0
+          img.w-100(src='@/assets/curso/temas/t4/2.png', alt='')
+        .col-lg-7
+          ul.lista-ul--color
+            li.d-flex.mb-3
+              i.fas.fa-angle-right3
+              div
+                p.mb-0 #[b Almacenamiento]
+                p.mb-0 #[b Información que debe conservarse:] ubicación, lote, cantidad y condiciones particulares.
+                p.mb-0 #[b Relación esperada:] permite localizar físicamente la existencia.
+            li.d-flex.mb-3
+              i.fas.fa-angle-right3
+              div
+                p.mb-0 #[b Reserva]
+                p.mb-0 #[b Información que debe conservarse:] orden, pedido, cantidad y fecha.
+                p.mb-0 #[b Relación esperada:] evita asignar la misma existencia a necesidades diferentes.
+
+      .row.justify-content-center.align-items-center.p-4(titulo="Producción y movimientos internos")
+        .col-lg-5.mb-3.mb-lg-0
+          img.w-100(src='@/assets/curso/temas/t4/3.png', alt='')
+        .col-lg-7
+          ul.lista-ul--color
+            li.d-flex.mb-3
+              i.fas.fa-angle-right3
+              div
+                p.mb-0 #[b Entrega a producción]
+                p.mb-0 #[b Información que debe conservarse:] orden, área, lote, cantidad, unidad y responsable.
+                p.mb-0 #[b Relación esperada:] relaciona el material con el proceso de transformación.
+            li.d-flex.mb-3
+              i.fas.fa-angle-right3
+              div
+                p.mb-0 #[b Transformación]
+                p.mb-0 #[b Información que debe conservarse:] materiales consumidos, cantidades obtenidas, desperdicios y lote resultante.
+                p.mb-0 #[b Relación esperada:] conecta las entradas con el producto en proceso o terminado.
+            li.d-flex.mb-3
+              i.fas.fa-angle-right3
+              div
+                p.mb-0 #[b Transferencia]
+                p.mb-0 #[b Información que debe conservarse:] ubicación de origen, ubicación de destino, cantidad y responsables.
+                p.mb-0 #[b Relación esperada:] mantiene continuidad durante el desplazamiento interno.
+
+      .row.justify-content-center.align-items-center(titulo="Liberación, despacho y devolución")
+        .col-lg-4.mb-3.mb-lg-0
+          img.w-100(src='@/assets/curso/temas/t4/4.png', alt='')
+        .col-lg-7
+          ul.lista-ul--color
+            li.d-flex.mb-3
+              i.fas.fa-angle-right3
+              div
+                p.mb-0 #[b Liberación]
+                p.mb-0 #[b Información que debe conservarse:] resultado de verificación, cantidad conforme y autorización.
+                p.mb-0 #[b Relación esperada:] habilita el producto para almacenamiento o despacho.
+            li.d-flex.mb-3
+              i.fas.fa-angle-right3
+              div
+                p.mb-0 #[b Despacho]
+                p.mb-0 #[b Información que debe conservarse:] cliente o destino, lote, cantidad, documento y unidad logística.
+                p.mb-0 #[b Relación esperada:] permite localizar las salidas asociadas con cada lote.
+            li.d-flex.mb-3
+              i.fas.fa-angle-right3
+              div
+                p.mb-0 #[b Devolución]
+                p.mb-0 #[b Información que debe conservarse:] origen, motivo, cantidad, condición y decisión.
+                p.mb-0 #[b Relación esperada:] conserva la historia de la existencia reintegrada.
+
+    figcaption.mb-4 Fuentes: GS1 (2017) e ISO (2020).
+
+    p El código de lote no tiene que describir todas las características del producto. Su función principal consiste en enlazar la unidad física con los datos conservados en el sistema. Incluir demasiada información dentro del código puede generar estructuras difíciles de mantener. GS1 diferencia la identificación de la referencia, el lote y la unidad serializada, lo cual permite seleccionar el nivel de granularidad requerido (GS1, 2017). 
+
+    .subt.mb-4(data-aos='fade-right')
+        img(src='@/assets/curso/temas/t1/ico.svg', alt='')
+        h3.mb-0.mx-3 Diferencias y márgenes de error
 
 
+    .row.justify-content-center.mb-3(data-aos="zoom-in-left")
+      .col-lg-5.p-0
+        img.w-100.h-100.d-block.object-fit-cover(src='@/assets/curso/temas/t4/img15.png', alt='')
+      .col-lg-7.bg2.p-4
+        p La diferencia de inventario se obtiene al comparar la cantidad física con la cantidad registrada:
+
+        p #[b Diferencia de inventario]
+        p #[b D = Qf - Qr]
+
+        p Donde:
+        ul.lista-ul--color
+          li.d-flex.mb-1
+            i.fas.fa-angle-right3
+            p.mb-0 #[b D] corresponde a la diferencia.
+          li.d-flex.mb-1
+            i.fas.fa-angle-right3
+            p.mb-0 #[b Qf] representa la cantidad física.
+          li.d-flex.mb-1
+            i.fas.fa-angle-right3
+            p.mb-0 #[b Qr] corresponde a la cantidad registrada.
+
+        p Una diferencia positiva indica una existencia física superior al registro; una diferencia negativa evidencia un faltante. Para expresar su magnitud relativa puede aplicarse:
+
+        p #[b Porcentaje de error en el inventario]
+        p #[b E% = (Qf - Qr) / Qr × 100]
+
+      .col-12
+        p.mt-3 El resultado utiliza el valor absoluto para mostrar el tamaño de la diferencia, sin compensar faltantes con sobrantes. Cuando el saldo registrado sea cero, esta fórmula no debe aplicarse; la existencia encontrada se investiga como un movimiento no registrado.
 
 
+    .row.justify-content-center.align-items-stretch.mb-4(data-aos="zoom-in-left")
+      .col-lg-3.col-md-4.p-0
+        img.w-100.h-100.d-block.object-fit-cover(src='@/assets/curso/temas/t4/img16.png', alt='')
+      .col-lg-9
+        .row.justify-content-center.align-items-center.mb-3
+          .col-lg-5.col-md-4.p-0
+            img.w-100.h-100.d-block.object-fit-cover(src='@/assets/curso/temas/t4/img17.svg', alt='')
+
+          .col-lg-6.col-md-4.bg4.p-4
+            p La exactitud de registros puede determinarse mediante:
+            p #[b Porcentaje de exactitud del inventario]
+            p #[b Exactitud = (Referencias dentro de la tolerancia / Referencias verificadas) × 100]
+        p La tolerancia debe definirse antes del conteo y considerar la naturaleza del artículo, la unidad, el método de medición y el riesgo asociado. No representa una autorización para aceptar pérdidas. En elementos controlados por unidad, referencias críticas o lotes que sustentan la trazabilidad, puede establecerse una tolerancia nula. En materiales medidos por longitud o masa pueden existir diferencias asociadas con resolución instrumental, humedad, tensión o redondeo.
 
 
+    .cajon.color-acento-contenido.p-4.mb-4
+      .h5 Distinción técnica
+      p.mb-0 La tolerancia operativa establece el límite aceptable para una diferencia; la incertidumbre de medición expresa la dispersión asociada con el resultado; y la pérdida de inventario representa una disminución que debe explicarse. Estos conceptos no deben utilizarse como equivalentes.
+
+    .subt.mb-4(data-aos='fade-right')
+        img(src='@/assets/curso/temas/t1/ico.svg', alt='')
+        h3.mb-0.mx-3 Causas frecuentes de diferencias de inventario y controles asociados
 
 
+    AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")(data-aos="zoom-in-left")
+      .row.justify-content-center(titulo="Unidad incorrecta")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] recepción en cajas y consumo en unidades sin conversión.
+          p #[b Control requerido:] definir unidad base y controlar los factores de presentación.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/012.png', alt='')
 
+      .row.justify-content-center(titulo="Movimiento no registrado")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] existencia trasladada o consumida sin documento.
+          p #[b Control requerido:] registrar cada movimiento en el momento de su ejecución.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/01.png', alt='')
 
+      .row.justify-content-center(titulo="Error de corte")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] movimientos físicos incluidos en periodos diferentes del registro.
+          p #[b Control requerido:] establecer fecha y hora de cierre para el conteo.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/02.png', alt='')
 
+      .row.justify-content-center(titulo="Lote o ubicación incorrectos")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] cantidad total correcta, pero asignada a otro lote o lugar.
+          p #[b Control requerido:] contar por código, lote, estado y ubicación.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/03.png', alt='')
 
+      .row.justify-content-center(titulo="Remanente considerado completo")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] cono o rollo abierto registrado con su cantidad inicial.
+          p #[b Control requerido:] medir o estimar con un método validado y registrar el saldo residual.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/04.png', alt='')
 
+      .row.justify-content-center(titulo="Conversión no actualizada")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] presentación comercial diferente de la configurada.
+          p #[b Control requerido:] verificar el factor en cada cambio de proveedor o empaque.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/05.png', alt='')
 
+      .row.justify-content-center(titulo="Producto en proceso duplicado")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] la misma unidad aparece en dos etapas simultáneamente.
+          p #[b Control requerido:] registrar transferencias entre estados sin generar cantidades adicionales.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/06.png', alt='')
 
+      .row.justify-content-center(titulo="Desperdicio no reportado")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] consumo superior al esperado sin movimiento de baja.
+          p #[b Control requerido:] identificar, cuantificar y autorizar desperdicios y daños.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/07.png', alt='')
 
+      .row.justify-content-center(titulo="Devolución pendiente")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] material retornado físicamente, pero no reintegrado al sistema.
+          p #[b Control requerido:] emitir el documento de devolución y verificar su recepción.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/08.png', alt='')
 
+      .row.justify-content-center(titulo="Mezcla de inventario retenido")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] existencia bloqueada incluida como disponible.
+          p #[b Control requerido:] segregar físicamente y controlar el estado en el sistema.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/09.png', alt='')
 
+      .row.justify-content-center(titulo="Error de medición")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] diferencias recurrentes en longitud o masa.
+          p #[b Control requerido:] verificar instrumento, método, resolución y condiciones de medición.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/010.png', alt='')
 
+      .row.justify-content-center(titulo="Error de digitación")
+        .col-lg-5.mb-2.mb-md-0
+          p #[b Manifestación:] cantidades invertidas, duplicadas o asignadas a otra referencia.
+          p #[b Control requerido:] aplicar validaciones, revisión y trazabilidad del usuario.
+        .col-lg-6.col-md-9
+          figure
+            img(src='@/assets/curso/temas/t4/011.png', alt='')
 
+   
+    figcaption.mb-3 Fuentes: BPIM (2026), Mercado (2007), Wild (2004, 2018) e ISO (2022b).
 
+    .subt.mb-4(data-aos='fade-right')
+        img(src='@/assets/curso/temas/t1/ico.svg', alt='')
+        h3.mb-0.mx-3 Tratamiento de las diferencias
 
+    .row.justify-content-center.align-items-center.mb-3(data-aos="zoom-in-left")
+      .col-lg-5.mb-3.col-md-8.p-0.col-10
+        figure
+          img.w-100(src='@/assets/curso/temas/t4/img20.png', alt='')
+      .col-lg-7
 
+            p El ajuste de inventario constituye el resultado de una investigación, no su punto de partida. Antes de modificar el saldo deben revisarse movimientos pendientes, documentos duplicados, unidades, lotes, ubicaciones, reservas, devoluciones y cortes de fecha. Si la diferencia persiste, se registra la causa confirmada o, cuando no pueda determinarse, la condición de causa no identificada.
+            p Las diferencias repetitivas requieren acciones sobre el proceso que las origina. Aumentar la frecuencia de conteo puede detectar el problema con mayor rapidez, pero no corrige por sí mismo errores de entrega, conversión, registro o segregación. La mejora debe concentrarse en el movimiento donde se pierde la correspondencia entre la existencia física y el sistema.
+            p La conciliación final debe conservar cantidad anterior, cantidad física, diferencia, unidad, valoración técnica de la causa, autorización y saldo ajustado. De este modo, el Kardex mantiene utilidad como registro operativo y como soporte para reconstruir la trayectoria de los materiales y productos.
+       
 
 
 
