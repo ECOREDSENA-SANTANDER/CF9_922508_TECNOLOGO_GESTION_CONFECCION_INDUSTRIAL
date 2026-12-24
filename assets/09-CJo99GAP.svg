@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="188" height="186.207" viewBox="0 0 188 186.207">
+  <defs>
+    <linearGradient id="linear-gradient" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ff9811"/>
+      <stop offset="1" stop-color="#ffb655"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#ffc477"/>
+      <stop offset="1" stop-color="#ffdaaa"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#a71159"/>
+      <stop offset="1" stop-color="#c61469"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-5" x1="0.5" y1="1" x2="0.5" gradientUnits="objectBoundingBox">
+      <stop offset="0.016" stop-color="#ff5023"/>
+      <stop offset="1" stop-color="#ff7956"/>
+    </linearGradient>
+  </defs>
+  <g id="Grupo_1211843" data-name="Grupo 1211843" transform="translate(-394.059 -3404.792)">
+    <rect id="Rectángulo_36179" data-name="Rectángulo 36179" width="188" height="97" rx="20" transform="translate(394.059 3494)" fill="#163b50"/>
+    <g id="Grupo_1212425" data-name="Grupo 1212425" transform="translate(408.946 3404.791)">
+      <g id="Grupo_1212422" data-name="Grupo 1212422" transform="translate(0 9.052)">
+        <path id="Trazado_1277806" data-name="Trazado 1277806" d="M138.049,96.787H54.314a2.265,2.265,0,0,1-2.263-2.263V56.051a2.265,2.265,0,0,1,2.263-2.263H92.787a2.265,2.265,0,0,1,2.263,2.263V62.84a6.8,6.8,0,0,0,6.789,6.789H129a6.8,6.8,0,0,0,6.789-6.789V15.315A11.328,11.328,0,0,0,124.47,4H22.631A11.328,11.328,0,0,0,11.315,15.315v2.263H6.789A6.8,6.8,0,0,0,0,24.368v18.1a6.8,6.8,0,0,0,6.789,6.789h4.526v70.156a11.328,11.328,0,0,0,11.315,11.315H133.522a11.328,11.328,0,0,0,11.315-11.315V103.576A6.8,6.8,0,0,0,138.049,96.787Z" transform="translate(0 -4)" fill="url(#linear-gradient)"/>
+        <circle id="Elipse_13741" data-name="Elipse 13741" cx="8.874" cy="8.874" r="8.874" transform="translate(106.804 36.745)" fill="url(#linear-gradient-2)"/>
+        <circle id="Elipse_13742" data-name="Elipse 13742" cx="13.865" cy="13.865" r="13.865" transform="translate(22.505 15.67)" fill="url(#linear-gradient-2)"/>
+        <path id="Trazado_1277807" data-name="Trazado 1277807" d="M25.842,39H12.263A2.262,2.262,0,0,0,10,41.263V52.579a2.262,2.262,0,0,0,2.263,2.263H25.842A2.262,2.262,0,0,0,28.1,52.579V41.263A2.262,2.262,0,0,0,25.842,39Z" transform="translate(12.631 40.208)" fill="url(#linear-gradient-4)"/>
+        <path id="Trazado_1277808" data-name="Trazado 1277808" d="M76.473,43H44.789A6.8,6.8,0,0,0,38,49.789V83.736a6.8,6.8,0,0,0,6.789,6.789H76.473a6.8,6.8,0,0,0,6.789-6.789V49.789A6.8,6.8,0,0,0,76.473,43Z" transform="translate(47.998 45.261)" fill="url(#linear-gradient-5)"/>
+        <g id="Grupo_1212417" data-name="Grupo 1212417" transform="translate(113.155 88.261)">
+          <path id="Trazado_1277809" data-name="Trazado 1277809" d="M52.263,52.052A2.262,2.262,0,0,1,50,49.789V45.263a2.263,2.263,0,1,1,4.526,0v4.526A2.262,2.262,0,0,1,52.263,52.052Z" transform="translate(-50 -43)" fill="url(#linear-gradient-4)"/>
+        </g>
+        <g id="Grupo_1212418" data-name="Grupo 1212418" transform="translate(113.155 99.576)">
+          <path id="Trazado_1277810" data-name="Trazado 1277810" d="M52.263,54.789A2.262,2.262,0,0,1,50,52.526V50.263a2.263,2.263,0,0,1,4.526,0v2.263A2.262,2.262,0,0,1,52.263,54.789Z" transform="translate(-50 -48)" fill="url(#linear-gradient-4)"/>
+        </g>
+        <g id="Grupo_1212419" data-name="Grupo 1212419" transform="translate(113.155 108.628)">
+          <path id="Trazado_1277811" data-name="Trazado 1277811" d="M52.263,58.789A2.262,2.262,0,0,1,50,56.526V54.263a2.263,2.263,0,1,1,4.526,0v2.263A2.262,2.262,0,0,1,52.263,58.789Z" transform="translate(-50 -52)" fill="url(#linear-gradient-4)"/>
+        </g>
+        <g id="Grupo_1212420" data-name="Grupo 1212420" transform="translate(113.155 117.681)">
+          <path id="Trazado_1277812" data-name="Trazado 1277812" d="M52.263,62.789A2.262,2.262,0,0,1,50,60.526V58.263a2.263,2.263,0,1,1,4.526,0v2.263A2.262,2.262,0,0,1,52.263,62.789Z" transform="translate(-50 -56)" fill="url(#linear-gradient-4)"/>
+        </g>
+        <g id="Grupo_1212421" data-name="Grupo 1212421" transform="translate(113.155 126.733)">
+          <path id="Trazado_1277813" data-name="Trazado 1277813" d="M52.263,69.052A2.262,2.262,0,0,1,50,66.789V62.263a2.263,2.263,0,1,1,4.526,0v4.526A2.262,2.262,0,0,1,52.263,69.052Z" transform="translate(-50 -60)" fill="url(#linear-gradient-4)"/>
+        </g>
+      </g>
+      <g id="Grupo_1212423" data-name="Grupo 1212423" transform="translate(106.365 9.052)">
+        <path id="Trazado_1277814" data-name="Trazado 1277814" d="M51.526,41.468V6.263a2.263,2.263,0,1,0-4.526,0v43A9.023,9.023,0,0,1,51.526,41.468Z" transform="translate(-47 -4)" fill="url(#linear-gradient-4)"/>
+        <path id="Trazado_1277815" data-name="Trazado 1277815" d="M55.263,4A2.262,2.262,0,0,0,53,6.263v35.2a9.028,9.028,0,0,1,4.526,7.794v-43A2.262,2.262,0,0,0,55.263,4Z" transform="translate(-39.421 -4)" fill="url(#linear-gradient-4)"/>
+      </g>
+      <path id="Trazado_1277816" data-name="Trazado 1277816" d="M55.789,39.789V33H51.263v6.789a2.263,2.263,0,0,0,0,4.526v2.263a2.263,2.263,0,0,0,4.526,0V44.315a2.263,2.263,0,1,0,0-4.526Z" transform="translate(61.892 41.682)" fill="url(#linear-gradient-4)"/>
+      <path id="Trazado_1277817" data-name="Trazado 1277817" d="M59.315,0H50.263a2.263,2.263,0,0,0,0,4.526h2.263V9.052h4.526V4.526h2.263a2.263,2.263,0,1,0,0-4.526Z" transform="translate(60.628)" fill="url(#linear-gradient-4)"/>
+      <g id="Grupo_1212424" data-name="Grupo 1212424" transform="translate(22.631 2.263)">
+        <path id="Trazado_1277818" data-name="Trazado 1277818" d="M14.526,3.263a2.263,2.263,0,0,0-4.526,0V7.789h4.526Z" transform="translate(-10 -1)" fill="url(#linear-gradient-4)"/>
+        <path id="Trazado_1277819" data-name="Trazado 1277819" d="M19.526,4.263a2.263,2.263,0,1,0-4.526,0V6.526h4.526Z" transform="translate(-3.685 0.263)" fill="url(#linear-gradient-4)"/>
+        <path id="Trazado_1277820" data-name="Trazado 1277820" d="M25.526,4.263a2.263,2.263,0,0,0-4.526,0V6.526h4.526Z" transform="translate(3.894 0.263)" fill="url(#linear-gradient-4)"/>
+      </g>
+      <path id="Trazado_1277821" data-name="Trazado 1277821" d="M11.315,10H6.789A6.8,6.8,0,0,0,0,16.789v18.1a6.8,6.8,0,0,0,6.789,6.789h4.526Z" transform="translate(0 12.631)" fill="url(#linear-gradient-2)"/>
+    </g>
+  </g>
+</svg>
